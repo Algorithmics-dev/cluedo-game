@@ -42,3 +42,8 @@ A mystery detective game developed with Python and Pygame.
 **Algorithmics Greece | Python Projects**
 
 Καλή διασκέδαση, ντετέκτιβ! 🕵️
+ ## 🚀 Δεν έχεις εγκαταστήσει το AlgoVS;
+
+Δες εδώ τον οδηγό εγκατάστασης και setup:
+
+👉 [Οδηγός εγκατάστασης AlgoVS](https://docs.google.com/presentation/d/1-8acILcD1-Ne2Xm2TMnFnpzm46EaShKFhd-fRShGJTA/edit?usp=sharing)
